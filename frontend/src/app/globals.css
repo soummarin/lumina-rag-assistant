@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-outfit), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-instrument), "Iowan Old Style", Georgia, serif;
+  --color-canvas: #100e0c;
+  --color-panel: #171512;
+  --color-raised: #211e1a;
+  --color-ink: #f4f0e8;
+  --color-muted: #a39b90;
+  --color-faint: #6f685f;
+  --color-line: rgba(244, 240, 232, 0.1);
+  --color-line-strong: rgba(244, 240, 232, 0.18);
+  --color-accent: #9b8cff;
+  --color-accent-ink: #1a1428;
+  --color-danger: #e7b2a8;
+}
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  html,
+  body {
+    height: 100%;
+    overflow: hidden;
+    background: var(--color-canvas);
+    color: var(--color-ink);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::selection {
+    background: rgba(155, 140, 255, 0.32);
+    color: #fff;
+  }
+
+  :focus-visible {
+    outline: 1px solid rgba(155, 140, 255, 0.85);
+    outline-offset: 2px;
+  }
+
+  button,
+  textarea,
+  input {
+    font: inherit;
+  }
+}
+
+.scroll-thin {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(244, 240, 232, 0.18) transparent;
+}
+
+.scroll-thin::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.scroll-thin::-webkit-scrollbar-thumb {
+  background: rgba(244, 240, 232, 0.16);
+  border-radius: 99px;
+  border: 2px solid transparent;
+  background-clip: padding-box;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
