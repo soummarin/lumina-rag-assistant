@@ -4,6 +4,12 @@ Lumina is a local document assistant. You add PDF, Markdown, or text files, ask 
 
 Nothing is sent to an external chat API. Embeddings and answer generation run on your machine.
 
+## Demo
+
+![Lumina answering questions and showing the passages it used](docs/demo/demo.gif)
+
+Recorded locally with the sample documents in `dataset/`. Flan-T5 Small is a very small model, so an answer can be incomplete or wrong even when the right passages are found. Check the sources.
+
 ## How it works
 
 Lumina uses retrieval-augmented generation.
@@ -56,7 +62,7 @@ From the project root.
 
 ### Backend
 
-A virtual environment is already included in `backend/venv`. To recreate it:
+Create a virtual environment and install the dependencies:
 
 ```bash
 cd backend
