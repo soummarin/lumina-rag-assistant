@@ -8,7 +8,7 @@ Nothing is sent to an external chat API. Embeddings and answer generation run on
 
 ![Lumina answering questions and showing the passages it used](docs/demo/demo.gif)
 
-Recorded locally with the sample documents in `dataset/`. Flan-T5 Small is a very small model, so an answer can be incomplete or wrong even when the right passages are found. Check the sources.
+Recorded locally with the sample documents in `dataset/`. Waiting time is cut. Flan-T5 Small is a very small model, so an answer can be incomplete or wrong even when the right passages are found. Check the sources.
 
 ## How it works
 
